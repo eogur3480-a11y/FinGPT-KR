@@ -1,0 +1,22 @@
+﻿venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+
+# 학습 및 대용량 원본 데이터
+data/
+tokenizer/tokenizer_corpus.txt
+
+# 백업 체크포인트 제외
+checkpoints/best_model.pth
+checkpoints/subset_best_model.pth
+checkpoints/subset_best_model_epoch5_backup.pth
+
+# 학습 및 평가 결과 제외
+results/
+
+# 배포 실행에 필요하지 않은 학습 및 평가 코드
+training/
+evaluation/
+diagnose_teacher_forcing.py
